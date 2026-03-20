@@ -1,0 +1,14 @@
+# 第三方素材包（本地保留，不上传）
+Legacy Collection/
+
+# 缓存和生成文件
+.DS_Store
+*.log
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 游戏资源（如果将来有独立的资源文件夹）
+# assets/
+# game-assets/
